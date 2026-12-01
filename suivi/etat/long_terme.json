@@ -1,12 +1,12 @@
 {
  "poche": "long_terme",
- "derniere_date": "2026-11-26 00:00:00",
+ "derniere_date": "2026-12-01 00:00:00",
  "dernier_prix": {
-  "EUNL.DE": 125.82499694824219,
-  "IS3N.DE": 42.39699935913086,
-  "EXS1.DE": 208.0,
-  "EUNH.DE": 106.38999938964844,
-  "4GLD.DE": 104.69000244140625
+  "EUNL.DE": 128.9250030517578,
+  "IS3N.DE": 45.37699890136719,
+  "EXS1.DE": 210.64999389648438,
+  "EUNH.DE": 106.43499755859375,
+  "4GLD.DE": 107.55000305175781
  },
  "plus_haut": 29957.560940237334,
  "historique": [
@@ -5205,6 +5205,18 @@
   [
    "2026-11-26 00:00:00",
    28097.77981424718
+  ],
+  [
+   "2026-11-27 00:00:00",
+   28285.339598182727
+  ],
+  [
+   "2026-11-30 00:00:00",
+   28447.829527381946
+  ],
+  [
+   "2026-12-01 00:00:00",
+   28463.030058387805
   ]
  ],
  "coupe_circuit": null,
@@ -5258,7 +5270,44 @@
     "frais": 11.038587433502197
    }
   },
-  "ordres": [],
+  "ordres": [
+   {
+    "symbole": "4GLD.DE",
+    "quantite": -4,
+    "motif": "reequilibrage",
+    "stop": null,
+    "objectif": null,
+    "setup": "",
+    "risque_max": null
+   },
+   {
+    "symbole": "EUNH.DE",
+    "quantite": -1,
+    "motif": "reequilibrage",
+    "stop": null,
+    "objectif": null,
+    "setup": "",
+    "risque_max": null
+   },
+   {
+    "symbole": "EUNL.DE",
+    "quantite": 1,
+    "motif": "reequilibrage",
+    "stop": null,
+    "objectif": null,
+    "setup": "",
+    "risque_max": null
+   },
+   {
+    "symbole": "EXS1.DE",
+    "quantite": 3,
+    "motif": "reequilibrage",
+    "stop": null,
+    "objectif": null,
+    "setup": "",
+    "risque_max": null
+   }
+  ],
   "trades": [],
   "mouvements": [
    {
