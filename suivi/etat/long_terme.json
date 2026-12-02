@@ -1,12 +1,12 @@
 {
  "poche": "long_terme",
- "derniere_date": "2026-12-01 00:00:00",
+ "derniere_date": "2026-12-02 00:00:00",
  "dernier_prix": {
-  "EUNL.DE": 128.9250030517578,
-  "IS3N.DE": 45.37699890136719,
-  "EXS1.DE": 210.64999389648438,
-  "EUNH.DE": 106.43499755859375,
-  "4GLD.DE": 107.55000305175781
+  "EUNL.DE": 130.52000427246094,
+  "IS3N.DE": 45.22100067138672,
+  "EXS1.DE": 212.75,
+  "EUNH.DE": 106.54000091552734,
+  "4GLD.DE": 108.08000183105469
  },
  "plus_haut": 29957.560940237334,
  "historique": [
@@ -5217,97 +5217,64 @@
   [
    "2026-12-01 00:00:00",
    28463.030058387805
+  ],
+  [
+   "2026-12-02 00:00:00",
+   28654.794504380312
   ]
  ],
  "coupe_circuit": null,
  "courtier": {
-  "cash": 787.070097450307,
+  "cash": 557.4840109110722,
   "cout_bps": 10,
   "glissement_bps": 2.0,
   "positions": {
    "EUNH.DE": {
     "symbole": "EUNH.DE",
-    "quantite": 106,
+    "quantite": 105,
     "prix_entree": 105.84033623990695,
     "date_entree": "2022-11-02 00:00:00",
     "setup": "",
     "stop": null,
     "stop_initial": null,
     "objectif": null,
-    "frais": 46.24464658030341
+    "frais": 46.350585387388065
    },
    "EXS1.DE": {
     "symbole": "EXS1.DE",
-    "quantite": 16,
-    "prix_entree": 211.84236305236817,
+    "quantite": 19,
+    "prix_entree": 211.69233353432105,
     "date_entree": "2026-11-03 00:00:00",
     "setup": "",
     "stop": null,
     "stop_initial": null,
     "objectif": null,
-    "frais": 3.3894778088378907
+    "frais": 4.0221543371521
    },
    "4GLD.DE": {
     "symbole": "4GLD.DE",
-    "quantite": 18,
+    "quantite": 14,
     "prix_entree": 112.08240955810547,
     "date_entree": "2026-11-03 00:00:00",
     "setup": "",
     "stop": null,
     "stop_initial": null,
     "objectif": null,
-    "frais": 2.0174833720458984
+    "frais": 2.4457576854003906
    },
    "EUNL.DE": {
     "symbole": "EUNL.DE",
-    "quantite": 86,
-    "prix_entree": 128.3556678314209,
+    "quantite": 87,
+    "prix_entree": 128.37256777648926,
     "date_entree": "2026-11-03 00:00:00",
     "setup": "",
     "stop": null,
     "stop_initial": null,
     "objectif": null,
-    "frais": 11.038587433502197
+    "frais": 11.168413396554566
    }
   },
-  "ordres": [
-   {
-    "symbole": "4GLD.DE",
-    "quantite": -4,
-    "motif": "reequilibrage",
-    "stop": null,
-    "objectif": null,
-    "setup": "",
-    "risque_max": null
-   },
-   {
-    "symbole": "EUNH.DE",
-    "quantite": -1,
-    "motif": "reequilibrage",
-    "stop": null,
-    "objectif": null,
-    "setup": "",
-    "risque_max": null
-   },
-   {
-    "symbole": "EUNL.DE",
-    "quantite": 1,
-    "motif": "reequilibrage",
-    "stop": null,
-    "objectif": null,
-    "setup": "",
-    "risque_max": null
-   },
-   {
-    "symbole": "EXS1.DE",
-    "quantite": 3,
-    "motif": "reequilibrage",
-    "stop": null,
-    "objectif": null,
-    "setup": "",
-    "risque_max": null
-   }
-  ],
+  "ordres": [],
   "trades": [],
   "mouvements": [
    {
@@ -6477,6 +6444,34 @@
     "symbole": "EUNL.DE",
     "quantite": 86,
     "prix": 128.3556678314209,
+    "motif": "reequilibrage"
+   },
+   {
+    "date": "2026-12-02 00:00:00",
+    "symbole": "4GLD.DE",
+    "quantite": -4,
+    "prix": 107.06857833862306,
+    "motif": "reequilibrage"
+   },
+   {
+    "date": "2026-12-02 00:00:00",
+    "symbole": "EUNH.DE",
+    "quantite": -1,
+    "prix": 105.93880708465576,
+    "motif": "reequilibrage"
+   },
+   {
+    "date": "2026-12-02 00:00:00",
+    "symbole": "EUNL.DE",
+    "quantite": 1,
+    "prix": 129.82596305236817,
+    "motif": "reequilibrage"
+   },
+   {
+    "date": "2026-12-02 00:00:00",
+    "symbole": "EXS1.DE",
+    "quantite": 3,
+    "prix": 210.89217610473634,
     "motif": "reequilibrage"
    }
   ]
