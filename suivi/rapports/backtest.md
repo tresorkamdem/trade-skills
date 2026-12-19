@@ -4,18 +4,18 @@
 
 ## Time Machine · swing (swing)
 
-Du 2021-10-25 au 2026-12-16, capital 10,000 → 12,697.
+Du 2021-10-25 au 2026-12-17, capital 10,000 → 12,697.
 
 | Mesure | Poche | Référence 1/n |
 | --- | --- | --- |
-| rendement_annuel | 0.046 | 0.162 |
-| vol_annuelle | 0.077 | 0.161 |
-| sharpe | 0.624 | 1.010 |
-| sortino | 0.904 | 1.465 |
+| rendement_annuel | 0.046 | 0.169 |
+| vol_annuelle | 0.077 | 0.162 |
+| sharpe | 0.623 | 1.046 |
+| sortino | 0.904 | 1.523 |
 | max_drawdown | -0.133 | -0.243 |
-| calmar | 0.347 | 0.667 |
+| calmar | 0.347 | 0.697 |
 
-Sharpe : intervalle de confiance à 95 % [-0.29 ; 1.50] : contient 0, résultat non significatif.
+Sharpe : intervalle de confiance à 95 % [-0.26 ; 1.49] : contient 0, résultat non significatif.
 
 ### Trades
 
@@ -31,46 +31,46 @@ Sharpe : intervalle de confiance à 95 % [-0.29 ; 1.50] : contient 0, résultat 
 
 ## Time Machine · day (day)
 
-Du 2026-07-31 au 2026-12-17, capital 5,000 → 4,649.
+Du 2026-07-31 au 2026-12-18, capital 5,000 → 4,665.
 
 | Mesure | Poche | Référence 1/n |
 | --- | --- | --- |
-| rendement_annuel | -0.172 | -0.099 |
-| vol_annuelle | 0.034 | 0.397 |
-| sharpe | -5.584 | -0.067 |
-| sortino | -5.974 | -0.095 |
+| rendement_annuel | -0.163 | -0.043 |
+| vol_annuelle | 0.034 | 0.396 |
+| sharpe | -5.192 | 0.085 |
+| sortino | -5.663 | 0.121 |
 | max_drawdown | -0.077 | -0.274 |
-| calmar | -2.230 | -0.361 |
+| calmar | -2.115 | -0.156 |
 
-Sharpe : intervalle de confiance à 95 % [-7.97 ; -4.20].
+Sharpe : intervalle de confiance à 95 % [-8.00 ; -4.30].
 
 ### Trades
 
-- Trades : 116
-- Taux de réussite : 42%
-- Gain moyen : 0.39 R ; perte moyenne : 0.51 R
-- Espérance : -0.13 R par trade
-- P&L total : -351 ; profit factor : 0.43
+- Trades : 118
+- Taux de réussite : 43%
+- Gain moyen : 0.41 R ; perte moyenne : 0.51 R
+- Espérance : -0.11 R par trade
+- P&L total : -335 ; profit factor : 0.46
 - ⚠️ Espérance négative : ne pas passer en argent réel avec ces règles.
 
 | Setup | Trades | R moyen | R total |
 | --- | --- | --- | --- |
-| range_ouverture | 116 | -0.13 | -14.7 |
+| range_ouverture | 118 | -0.11 | -13.4 |
 
 ## Time Machine · long_terme (long_terme)
 
-Du 2021-10-25 au 2026-12-16, capital 20,000 → 31,436.
+Du 2021-10-25 au 2026-12-17, capital 20,000 → 31,824.
 
 | Mesure | Poche | Référence 1/n |
 | --- | --- | --- |
-| rendement_annuel | 0.091 | 0.083 |
+| rendement_annuel | 0.093 | 0.086 |
 | vol_annuelle | 0.068 | 0.102 |
-| sharpe | 1.312 | 0.833 |
-| sortino | 1.972 | 1.188 |
+| sharpe | 1.342 | 0.864 |
+| sortino | 2.023 | 1.236 |
 | max_drawdown | -0.075 | -0.144 |
-| calmar | 1.213 | 0.575 |
+| calmar | 1.247 | 0.600 |
 
-Sharpe : intervalle de confiance à 95 % [0.57 ; 2.20].
+Sharpe : intervalle de confiance à 95 % [0.55 ; 2.20].
 
 ### Trades
 
@@ -78,16 +78,16 @@ Rééquilibrages mensuels : 212 ordres.
 
 ## Time Machine · tradingview (signaux)
 
-Du 2021-10-25 au 2026-12-16, capital 5,000 → 5,000.
+Du 2021-10-25 au 2026-12-17, capital 5,000 → 5,000.
 
 | Mesure | Poche | Référence 1/n |
 | --- | --- | --- |
-| rendement_annuel | 0.000 | 0.163 |
-| vol_annuelle | 0.000 | 0.183 |
-| sharpe | nan | 0.917 |
-| sortino | nan | 1.339 |
+| rendement_annuel | 0.000 | 0.172 |
+| vol_annuelle | 0.000 | 0.184 |
+| sharpe | nan | 0.953 |
+| sortino | nan | 1.398 |
 | max_drawdown | 0.000 | -0.281 |
-| calmar | nan | 0.582 |
+| calmar | nan | 0.612 |
 
 Sharpe : trop peu de jours de données pour un intervalle de confiance.
 
