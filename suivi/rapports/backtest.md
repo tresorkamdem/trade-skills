@@ -4,18 +4,18 @@
 
 ## Time Machine · swing (swing)
 
-Du 2021-10-25 au 2026-12-17, capital 10,000 → 12,697.
+Du 2021-10-25 au 2026-12-21, capital 10,000 → 12,697.
 
 | Mesure | Poche | Référence 1/n |
 | --- | --- | --- |
-| rendement_annuel | 0.046 | 0.169 |
+| rendement_annuel | 0.046 | 0.172 |
 | vol_annuelle | 0.077 | 0.162 |
-| sharpe | 0.623 | 1.046 |
-| sortino | 0.904 | 1.523 |
+| sharpe | 0.623 | 1.062 |
+| sortino | 0.903 | 1.547 |
 | max_drawdown | -0.133 | -0.243 |
-| calmar | 0.347 | 0.697 |
+| calmar | 0.347 | 0.710 |
 
-Sharpe : intervalle de confiance à 95 % [-0.26 ; 1.49] : contient 0, résultat non significatif.
+Sharpe : intervalle de confiance à 95 % [-0.26 ; 1.51] : contient 0, résultat non significatif.
 
 ### Trades
 
@@ -31,31 +31,31 @@ Sharpe : intervalle de confiance à 95 % [-0.26 ; 1.49] : contient 0, résultat 
 
 ## Time Machine · day (day)
 
-Du 2026-07-31 au 2026-12-18, capital 5,000 → 4,665.
+Du 2026-07-31 au 2026-12-21, capital 5,000 → 4,659.
 
 | Mesure | Poche | Référence 1/n |
 | --- | --- | --- |
-| rendement_annuel | -0.163 | -0.043 |
-| vol_annuelle | 0.034 | 0.396 |
-| sharpe | -5.192 | 0.085 |
-| sortino | -5.663 | 0.121 |
-| max_drawdown | -0.077 | -0.274 |
-| calmar | -2.115 | -0.156 |
+| rendement_annuel | -0.164 | -0.036 |
+| vol_annuelle | 0.035 | 0.394 |
+| sharpe | -5.133 | 0.102 |
+| sortino | -5.629 | 0.145 |
+| max_drawdown | -0.075 | -0.274 |
+| calmar | -2.193 | -0.131 |
 
-Sharpe : intervalle de confiance à 95 % [-8.00 ; -4.30].
+Sharpe : intervalle de confiance à 95 % [-7.51 ; -3.92].
 
 ### Trades
 
-- Trades : 118
+- Trades : 119
 - Taux de réussite : 43%
-- Gain moyen : 0.41 R ; perte moyenne : 0.51 R
+- Gain moyen : 0.42 R ; perte moyenne : 0.51 R
 - Espérance : -0.11 R par trade
-- P&L total : -335 ; profit factor : 0.46
+- P&L total : -341 ; profit factor : 0.46
 - ⚠️ Espérance négative : ne pas passer en argent réel avec ces règles.
 
 | Setup | Trades | R moyen | R total |
 | --- | --- | --- | --- |
-| range_ouverture | 118 | -0.11 | -13.4 |
+| range_ouverture | 119 | -0.11 | -13.7 |
 
 ## Time Machine · long_terme (long_terme)
 
@@ -78,16 +78,16 @@ Rééquilibrages mensuels : 212 ordres.
 
 ## Time Machine · tradingview (signaux)
 
-Du 2021-10-25 au 2026-12-17, capital 5,000 → 5,000.
+Du 2021-10-25 au 2026-12-21, capital 5,000 → 5,000.
 
 | Mesure | Poche | Référence 1/n |
 | --- | --- | --- |
-| rendement_annuel | 0.000 | 0.172 |
+| rendement_annuel | 0.000 | 0.175 |
 | vol_annuelle | 0.000 | 0.184 |
-| sharpe | nan | 0.953 |
-| sortino | nan | 1.398 |
+| sharpe | nan | 0.969 |
+| sortino | nan | 1.422 |
 | max_drawdown | 0.000 | -0.281 |
-| calmar | nan | 0.612 |
+| calmar | nan | 0.624 |
 
 Sharpe : trop peu de jours de données pour un intervalle de confiance.
 
