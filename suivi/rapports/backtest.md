@@ -8,12 +8,12 @@ Du 2021-10-25 au 2026-12-21, capital 10,000 → 12,697.
 
 | Mesure | Poche | Référence 1/n |
 | --- | --- | --- |
-| rendement_annuel | 0.046 | 0.172 |
+| rendement_annuel | 0.046 | 0.173 |
 | vol_annuelle | 0.077 | 0.162 |
-| sharpe | 0.623 | 1.062 |
-| sortino | 0.903 | 1.547 |
+| sharpe | 0.623 | 1.065 |
+| sortino | 0.903 | 1.551 |
 | max_drawdown | -0.133 | -0.243 |
-| calmar | 0.347 | 0.710 |
+| calmar | 0.347 | 0.712 |
 
 Sharpe : intervalle de confiance à 95 % [-0.26 ; 1.51] : contient 0, résultat non significatif.
 
@@ -31,31 +31,31 @@ Sharpe : intervalle de confiance à 95 % [-0.26 ; 1.51] : contient 0, résultat 
 
 ## Time Machine · day (day)
 
-Du 2026-07-31 au 2026-12-21, capital 5,000 → 4,659.
+Du 2026-07-31 au 2026-12-22, capital 5,000 → 4,627.
 
 | Mesure | Poche | Référence 1/n |
 | --- | --- | --- |
-| rendement_annuel | -0.164 | -0.036 |
-| vol_annuelle | 0.035 | 0.394 |
-| sharpe | -5.133 | 0.102 |
-| sortino | -5.629 | 0.145 |
-| max_drawdown | -0.075 | -0.274 |
-| calmar | -2.193 | -0.131 |
+| rendement_annuel | -0.177 | -0.098 |
+| vol_annuelle | 0.035 | 0.395 |
+| sharpe | -5.609 | -0.067 |
+| sortino | -6.011 | -0.095 |
+| max_drawdown | -0.081 | -0.274 |
+| calmar | -2.180 | -0.358 |
 
-Sharpe : intervalle de confiance à 95 % [-7.51 ; -3.92].
+Sharpe : intervalle de confiance à 95 % [-8.02 ; -4.31].
 
 ### Trades
 
-- Trades : 119
+- Trades : 121
 - Taux de réussite : 43%
-- Gain moyen : 0.42 R ; perte moyenne : 0.51 R
-- Espérance : -0.11 R par trade
-- P&L total : -341 ; profit factor : 0.46
+- Gain moyen : 0.40 R ; perte moyenne : 0.52 R
+- Espérance : -0.13 R par trade
+- P&L total : -373 ; profit factor : 0.43
 - ⚠️ Espérance négative : ne pas passer en argent réel avec ces règles.
 
 | Setup | Trades | R moyen | R total |
 | --- | --- | --- | --- |
-| range_ouverture | 119 | -0.11 | -13.7 |
+| range_ouverture | 121 | -0.13 | -15.3 |
 
 ## Time Machine · long_terme (long_terme)
 
@@ -84,10 +84,10 @@ Du 2021-10-25 au 2026-12-21, capital 5,000 → 5,000.
 | --- | --- | --- |
 | rendement_annuel | 0.000 | 0.175 |
 | vol_annuelle | 0.000 | 0.184 |
-| sharpe | nan | 0.969 |
-| sortino | nan | 1.422 |
+| sharpe | nan | 0.971 |
+| sortino | nan | 1.425 |
 | max_drawdown | 0.000 | -0.281 |
-| calmar | nan | 0.624 |
+| calmar | nan | 0.625 |
 
 Sharpe : trop peu de jours de données pour un intervalle de confiance.
 
