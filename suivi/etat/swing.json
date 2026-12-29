@@ -1,20 +1,20 @@
 {
  "poche": "swing",
- "derniere_date": "2026-12-24 00:00:00",
+ "derniere_date": "2026-12-28 00:00:00",
  "dernier_prix": {
-  "SXR8.DE": 737.5599975585938,
-  "SXRV.DE": 1471.199951171875,
-  "EUNL.DE": 130.27499389648438,
-  "EXS1.DE": 213.75,
-  "IS3N.DE": 44.034000396728516,
-  "4GLD.DE": 108.1500015258789,
-  "AAPL": 345.6700134277344,
-  "MSFT": 466.6300048828125,
-  "NVDA": 141.8300018310547,
-  "AMZN": 274.2099914550781,
-  "SAP.DE": 187.47999572753906,
-  "SIE.DE": 259.70001220703125,
-  "ALV.DE": 475.1000061035156
+  "SXR8.DE": 749.6400146484375,
+  "SXRV.DE": 1496.5999755859375,
+  "EUNL.DE": 132.3249969482422,
+  "EXS1.DE": 218.0,
+  "IS3N.DE": 44.17900085449219,
+  "4GLD.DE": 108.0199966430664,
+  "AAPL": 343.760009765625,
+  "MSFT": 463.7300109863281,
+  "NVDA": 141.85000610351562,
+  "AMZN": 274.0400085449219,
+  "SAP.DE": 191.63999938964844,
+  "SIE.DE": 264.8999938964844,
+  "ALV.DE": 486.0
  },
  "plus_haut": 14595.781271857739,
  "historique": [
@@ -5361,11 +5361,15 @@
   [
    "2026-12-24 00:00:00",
    12664.197595929898
+  ],
+  [
+   "2026-12-28 00:00:00",
+   12669.66220341896
   ]
  ],
  "coupe_circuit": null,
  "courtier": {
-  "cash": 11018.93764719943,
+  "cash": 9567.42215214943,
   "cout_bps": 5.0,
   "glissement_bps": 2.0,
   "positions": {
@@ -5375,21 +5379,41 @@
     "prix_entree": 270.85414779052735,
     "date_entree": "2026-12-22 00:00:00",
     "setup": "cassure_donchian",
-    "stop": 259.81326069012175,
+    "stop": 260.2358987902414,
     "stop_initial": 253.1772686485667,
     "objectif": null,
     "frais": 0.812562443371582
+   },
+   "ALV.DE": {
+    "symbole": "ALV.DE",
+    "quantite": 3,
+    "prix_entree": 483.5967,
+    "date_entree": "2026-12-28 00:00:00",
+    "setup": "cassure_donchian",
+    "stop": 471.1875922689548,
+    "stop_initial": 460.04064573027404,
+    "objectif": null,
+    "frais": 0.72539505
    }
   },
   "ordres": [
    {
-    "symbole": "ALV.DE",
-    "quantite": 6,
+    "symbole": "SXR8.DE",
+    "quantite": 4,
     "motif": "entree",
-    "stop": 460.04064573027404,
+    "stop": 726.0252925572254,
     "objectif": null,
     "setup": "cassure_donchian",
-    "risque_max": 90.35616223944953
+    "risque_max": 94.45888836484846
+   },
+   {
+    "symbole": "EXS1.DE",
+    "quantite": 14,
+    "motif": "entree",
+    "stop": 212.13182871409464,
+    "objectif": null,
+    "setup": "cassure_donchian",
+    "risque_max": 82.15439800267507
    }
   ],
   "trades": [
@@ -11712,6 +11736,13 @@
     "symbole": "AMZN",
     "quantite": 6,
     "prix": 270.85414779052735,
+    "motif": "entree"
+   },
+   {
+    "date": "2026-12-28 00:00:00",
+    "symbole": "ALV.DE",
+    "quantite": 3,
+    "prix": 483.5967,
     "motif": "entree"
    }
   ]
