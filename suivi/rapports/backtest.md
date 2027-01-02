@@ -31,31 +31,31 @@ Sharpe : intervalle de confiance à 95 % [-0.30 ; 1.53] : contient 0, résultat 
 
 ## Time Machine · day (day)
 
-Du 2026-07-31 au 2026-12-31, capital 5,000 → 4,645.
+Du 2026-07-31 au 2026-12-31, capital 5,000 → 4,632.
 
 | Mesure | Poche | Référence 1/n |
 | --- | --- | --- |
-| rendement_annuel | -0.161 | -0.113 |
-| vol_annuelle | 0.036 | 0.385 |
-| sharpe | -4.900 | -0.121 |
-| sortino | -5.473 | -0.170 |
-| max_drawdown | -0.079 | -0.274 |
-| calmar | -2.038 | -0.412 |
+| rendement_annuel | -0.166 | -0.113 |
+| vol_annuelle | 0.035 | 0.385 |
+| sharpe | -5.140 | -0.120 |
+| sortino | -5.669 | -0.169 |
+| max_drawdown | -0.081 | -0.274 |
+| calmar | -2.041 | -0.411 |
 
-Sharpe : intervalle de confiance à 95 % [-7.19 ; -3.76].
+Sharpe : intervalle de confiance à 95 % [-7.63 ; -4.06].
 
 ### Trades
 
-- Trades : 125
-- Taux de réussite : 42%
-- Gain moyen : 0.44 R ; perte moyenne : 0.53 R
+- Trades : 126
+- Taux de réussite : 43%
+- Gain moyen : 0.43 R ; perte moyenne : 0.53 R
 - Espérance : -0.12 R par trade
-- P&L total : -355 ; profit factor : 0.48
+- P&L total : -368 ; profit factor : 0.47
 - ⚠️ Espérance négative : ne pas passer en argent réel avec ces règles.
 
 | Setup | Trades | R moyen | R total |
 | --- | --- | --- | --- |
-| range_ouverture | 125 | -0.12 | -14.8 |
+| range_ouverture | 126 | -0.12 | -15.4 |
 
 ## Time Machine · long_terme (long_terme)
 
